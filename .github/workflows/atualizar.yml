@@ -1,0 +1,49 @@
+# =============================================================================
+# Atualização automática diária
+# =============================================================================
+# O GitHub liga um computador na nuvem todo dia útil às 19h (horário de
+# Brasília, depois do fechamento da B3), roda o pipeline e a análise de risco,
+# e salva os resultados de volta no repositório. O README, os gráficos e os
+# CSVs do Power BI ficam sempre atualizados, sem você abrir o computador.
+#
+# Também dá para rodar na mão: aba "Actions" > "Atualizar dados de risco" > "Run workflow".
+
+name: Atualizar dados de risco
+
+on:
+  schedule:
+    - cron: "0 22 * * 1-5"   # 22h UTC = 19h de Brasília, de segunda a sexta
+  workflow_dispatch:          # botão para rodar manualmente
+
+permissions:
+  contents: write             # permite salvar os resultados no repositório
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código do repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Instalar as bibliotecas
+        run: pip install -r requirements.txt
+
+      - name: Pipeline (bronze, prata, ouro)
+        run: python -m src.pipeline
+
+      - name: Análise de risco
+        run: python -m src.analisar
+
+      - name: Salvar os resultados no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md reports data/powerbi
+          git diff --cached --quiet || git commit -m "Atualização automática dos dados ($(date +'%d/%m/%Y'))"
+          git push

@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Banco DuckDB (é refeito a cada execução; os resultados vão em reports/ e data/powerbi/)
+data/lake/
+
+# Temporários
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
