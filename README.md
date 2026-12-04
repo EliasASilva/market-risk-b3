@@ -90,15 +90,15 @@ O arquivo do dashboard é o [`dashboard_risco.pbix`](dashboard_risco.pbix).
 
 **Visão geral**: VaR, CVaR, retorno acumulado e maior queda da carteira.
 
-![Visão geral](reports/figuras/powerbi_1.png)
+![Visão geral](reports/powerbi_1.png)
 
 **VaR e backtest**: perdas reais contra o VaR e o teste de Kupiec.
 
-![VaR e backtest](reports/figuras/powerbi_2.png)
+![VaR e backtest](reports/powerbi_2.png)
 
 **Estresse e composição**: crises brasileiras aplicadas à carteira de hoje.
 
-![Estresse e composição](reports/figuras/powerbi_3.png)
+![Estresse e composição](reports/powerbi_3.png)
 
 ## Limitações
 
