@@ -1,29 +1,29 @@
 # Resultados (gerado automaticamente por src/analisar.py)
 
 Carteira de 10 ações com pesos iguais, R$ 1.000.000 investidos.
-Período: 05/01/2015 a 03/12/2026 (2.966 pregões).
+Período: 05/01/2015 a 04/12/2026 (2.967 pregões).
 
 ## 1. VaR e CVaR para o próximo dia (janela de 252 pregões)
 
 | metodo      | confianca   | var   | cvar   | var_reais   | cvar_reais   |
 |:------------|:------------|:------|:-------|:------------|:-------------|
 | Histórico   | 95%         | 1,77% | 3,20%  | R$ 17.697   | R$ 32.030    |
-| Paramétrico | 95%         | 2,52% | 3,17%  | R$ 25.221   | R$ 31.666    |
-| Monte Carlo | 95%         | 2,38% | 3,49%  | R$ 23.819   | R$ 34.932    |
+| Paramétrico | 95%         | 2,52% | 3,17%  | R$ 25.234   | R$ 31.678    |
+| Monte Carlo | 95%         | 2,38% | 3,48%  | R$ 23.755   | R$ 34.832    |
 | Histórico   | 99%         | 2,98% | 6,36%  | R$ 29.833   | R$ 63.589    |
-| Paramétrico | 99%         | 3,57% | 4,10%  | R$ 35.731   | R$ 40.957    |
-| Monte Carlo | 99%         | 4,12% | 5,45%  | R$ 41.206   | R$ 54.480    |
+| Paramétrico | 99%         | 3,57% | 4,10%  | R$ 35.744   | R$ 40.970    |
+| Monte Carlo | 99%         | 4,09% | 5,41%  | R$ 40.940   | R$ 54.083    |
 
 ## 2. Backtest (cada dia previsto só com o ano anterior)
 
 | metodo      | confianca   | dias   | excecoes   | esperado   | taxa_excecoes   | kupiec_p   | resultado   | excecoes_250d   | zona_basileia   |
 |:------------|:------------|:-------|:-----------|:-----------|:----------------|:-----------|:------------|:----------------|:----------------|
-| Histórico   | 95%         | 2714   | 139        | 135,7      | 5,12%           | 0,772      | Aprovado    | 21              | -               |
-| Paramétrico | 95%         | 2714   | 127        | 135,7      | 4,68%           | 0,439      | Aprovado    | 15              | -               |
-| Monte Carlo | 95%         | 2714   | 150        | 135,7      | 5,53%           | 0,215      | Aprovado    | 17              | -               |
-| Histórico   | 99%         | 2714   | 36         | 27,1       | 1,33%           | 0,104      | Aprovado    | 5               | Amarela         |
-| Paramétrico | 99%         | 2714   | 37         | 27,1       | 1,36%           | 0,071      | Aprovado    | 6               | Amarela         |
-| Monte Carlo | 99%         | 2714   | 27         | 27,1       | 0,99%           | 0,978      | Aprovado    | 6               | Amarela         |
+| Histórico   | 95%         | 2715   | 139        | 135,8      | 5,12%           | 0,776      | Aprovado    | 21              | -               |
+| Paramétrico | 95%         | 2715   | 127        | 135,8      | 4,68%           | 0,436      | Aprovado    | 15              | -               |
+| Monte Carlo | 95%         | 2715   | 150        | 135,8      | 5,52%           | 0,217      | Aprovado    | 17              | -               |
+| Histórico   | 99%         | 2715   | 36         | 27,2       | 1,33%           | 0,104      | Aprovado    | 5               | Amarela         |
+| Paramétrico | 99%         | 2715   | 37         | 27,2       | 1,36%           | 0,072      | Aprovado    | 6               | Amarela         |
+| Monte Carlo | 99%         | 2715   | 27         | 27,2       | 0,99%           | 0,977      | Aprovado    | 6               | Amarela         |
 
 ## 3. Estresse com crises reais
 
@@ -37,11 +37,11 @@ Período: 05/01/2015 a 03/12/2026 (2.966 pregões).
 
 | ticker   | peso   | vol_anual   | contribuicao_risco   | setor               |
 |:---------|:-------|:------------|:---------------------|:--------------------|
-| RENT3    | 10%    | 63,2%       | 23,0%                | Locação de veículos |
-| LREN3    | 10%    | 56,2%       | 19,2%                | Varejo              |
-| BBAS3    | 10%    | 46,7%       | 16,2%                | Bancos              |
+| RENT3    | 10%    | 63,3%       | 23,0%                | Locação de veículos |
+| LREN3    | 10%    | 56,2%       | 19,1%                | Varejo              |
+| BBAS3    | 10%    | 46,8%       | 16,2%                | Bancos              |
 | ITUB4    | 10%    | 31,8%       | 11,3%                | Bancos              |
-| EGIE3    | 10%    | 29,8%       | 9,3%                 | Energia elétrica    |
+| EGIE3    | 10%    | 29,9%       | 9,3%                 | Energia elétrica    |
 | ABEV3    | 10%    | 27,5%       | 6,8%                 | Bebidas             |
 | VALE3    | 10%    | 29,7%       | 4,8%                 | Mineração           |
 | WEGE3    | 10%    | 31,2%       | 4,6%                 | Bens industriais    |
@@ -55,5 +55,5 @@ a carteira junta tem VaR de 2,98% (**43% menor**).
 
 |          | retorno total   | retorno ao ano   | volatilidade ao ano   | Sharpe (vs CDI)   | maior queda   |
 |:---------|:----------------|:-----------------|:----------------------|:------------------|:--------------|
-| Carteira | 548,4%          | 17,2%            | 22,7%                 | 0,39              | -41,6%        |
-| Ibovespa | 251,9%          | 11,3%            | 23,5%                 | 0,16              | -46,8%        |
+| Carteira | 547,8%          | 17,2%            | 22,7%                 | 0,39              | -41,6%        |
+| Ibovespa | 251,0%          | 11,3%            | 23,5%                 | 0,16              | -46,8%        |
