@@ -24,15 +24,15 @@
 ## Resultados
 
 <!-- RESULTADOS:INICIO -->
-Dados até **04/12/2026**, atualizados automaticamente pelo GitHub Actions.
+Dados até **07/12/2026**, atualizados automaticamente pelo GitHub Actions.
 
 **Quanto a carteira de R$ 1.000.000 pode perder amanhã (99% de confiança):**
 
 | Método | VaR 99% | CVaR 99% | Exceções no backtest | Teste de Kupiec | Semáforo de Basileia (250 dias) |
 |---|---|---|---|---|---|
 | Histórico | 2,98% (R$ 29.833) | 6,36% | 36 (esperado 27,2) | Aprovado | Amarela |
-| Paramétrico | 3,57% (R$ 35.744) | 4,10% | 37 (esperado 27,2) | Aprovado | Amarela |
-| Monte Carlo | 4,09% (R$ 40.940) | 5,41% | 27 (esperado 27,2) | Aprovado | Amarela |
+| Paramétrico | 3,58% (R$ 35.782) | 4,10% | 37 (esperado 27,2) | Aprovado | Amarela |
+| Monte Carlo | 4,10% (R$ 40.984) | 5,43% | 27 (esperado 27,2) | Aprovado | Amarela |
 
 **Estresse: se as crises do passado acontecessem com esta carteira:**
 
@@ -43,7 +43,7 @@ Dados até **04/12/2026**, atualizados automaticamente pelo GitHub Actions.
 | Crash da COVID (fev-mar/2020) | -39,6% (-R$ 395.888) | -44,5% |
 
 - **Diversificação:** o VaR da carteira é **43% menor** do que a soma do VaR de cada ação isolada.
-- **Desempenho desde 01/2015:** 17,2% ao ano, volatilidade de 22,7% e maior queda de -41,6%.
+- **Desempenho desde 01/2015:** 17,1% ao ano, volatilidade de 22,7% e maior queda de -41,6%.
 <!-- RESULTADOS:FIM -->
 
 <p align="center">
