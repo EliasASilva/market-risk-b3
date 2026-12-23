@@ -24,21 +24,21 @@
 ## Resultados
 
 <!-- RESULTADOS:INICIO -->
-Dados até **18/12/2026**, atualizados automaticamente pelo GitHub Actions.
+Dados até **22/12/2026**, atualizados automaticamente pelo GitHub Actions.
 
 **Quanto a carteira de R$ 1.000.000 pode perder amanhã (99% de confiança):**
 
 | Método | VaR 99% | CVaR 99% | Exceções no backtest | Teste de Kupiec | Semáforo de Basileia (250 dias) |
 |---|---|---|---|---|---|
 | Histórico | 2,85% (R$ 28.486) | 6,14% | 36 (esperado 27,3) | Aprovado | Verde |
-| Paramétrico | 3,55% (R$ 35.475) | 4,06% | 37 (esperado 27,3) | Aprovado | Amarela |
-| Monte Carlo | 3,97% (R$ 39.750) | 5,34% | 27 (esperado 27,3) | Aprovado | Amarela |
+| Paramétrico | 3,56% (R$ 35.563) | 4,07% | 37 (esperado 27,3) | Aprovado | Amarela |
+| Monte Carlo | 4,03% (R$ 40.257) | 5,39% | 27 (esperado 27,3) | Aprovado | Amarela |
 
 **Estresse: se as crises do passado acontecessem com esta carteira:**
 
 | Cenário | Carteira | Ibovespa |
 |---|---|---|
-| Joesley Day (18/05/2017) | -7,5% (-R$ 74.708) | -8,8% |
+| Joesley Day (18/05/2017) | -7,5% (-R$ 74.707) | -8,8% |
 | Greve dos caminhoneiros (mai-jun/2018) | -15,1% (-R$ 151.067) | -16,0% |
 | Crash da COVID (fev-mar/2020) | -39,6% (-R$ 395.888) | -44,5% |
 
