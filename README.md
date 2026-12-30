@@ -24,15 +24,15 @@
 ## Resultados
 
 <!-- RESULTADOS:INICIO -->
-Dados até **23/12/2026**, atualizados automaticamente pelo GitHub Actions.
+Dados até **29/12/2026**, atualizados automaticamente pelo GitHub Actions.
 
 **Quanto a carteira de R$ 1.000.000 pode perder amanhã (99% de confiança):**
 
 | Método | VaR 99% | CVaR 99% | Exceções no backtest | Teste de Kupiec | Semáforo de Basileia (250 dias) |
 |---|---|---|---|---|---|
 | Histórico | 2,85% (R$ 28.486) | 6,14% | 36 (esperado 27,3) | Aprovado | Verde |
-| Paramétrico | 3,54% (R$ 35.391) | 4,05% | 37 (esperado 27,3) | Aprovado | Amarela |
-| Monte Carlo | 3,97% (R$ 39.744) | 5,33% | 27 (esperado 27,3) | Aprovado | Amarela |
+| Paramétrico | 3,54% (R$ 35.372) | 4,05% | 37 (esperado 27,3) | Aprovado | Amarela |
+| Monte Carlo | 4,07% (R$ 40.728) | 5,34% | 27 (esperado 27,3) | Aprovado | Amarela |
 
 **Estresse: se as crises do passado acontecessem com esta carteira:**
 
